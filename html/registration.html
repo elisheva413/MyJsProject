@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src ="../js/registration.js"></script>
+    <title>registration</title>
+    <link rel="stylesheet" href="../css/registration.css">
+</head>
+<body>
+    <div class="signIn">
+        <h2>הרשמה</h2>
+        <form >
+            <label for="username">שם משתמש:</label>
+            <input type="text" class="username" required>
+            <label for ="email">אימייל:</label>
+            <input type ="email" class="email" required>
+            <label for="password">סיסמה:</label>
+            <input type="password" class="password" required>
+            <div class="StrongPassword">על הסיסמה להכיל לפחות 6 תוים. אות גדולה, אות קטנה וספרה</div>
+            <label for="password">אימות סיסמה:</label>
+            <input type="password" class="CheckPassword" required>
+            <div class="notGood">אימות נכשל...נסה שוב</div>
+            <div class="existAlready">משתמש כבר קיים במערכת </div>
+            <button type="submit">הרשם</button>
+        </form>
+        <p>כבר יש לך חשבון? <a href="../LogIn.html">התחברות</a></p>
+    </div>
+
+
+    
+</body>
+</html>

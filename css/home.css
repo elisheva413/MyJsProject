@@ -1,0 +1,78 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("../images/open7.jpg"); 
+    background-size: 100% 100%;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+}
+h1{
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #5c3d8c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 52vh;
+
+}
+.pic{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.827);
+    border-radius: 30px;
+    width: 70vw;
+    height: 75vh;
+    margin-left: 20vh;
+    margin-right: 30vh;
+   /* margin-top: 5vh;*/
+       transition: transform 0.3s;
+
+
+}
+.p:hover{
+    
+    transform: scale(1.05);
+
+}
+
+.p{
+    width: 30vw;
+    height: 32vh;
+    margin: 2%;
+    border-radius: 20px;
+}
+
+ .p img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}  
+.top{
+    flex-direction: column;
+    display: flex;
+    width: 6vw;
+    height: 2vh;
+    margin-right: 5vh;
+    margin-top: 2vh;
+    color: #5c3d8c;
+
+}
+a{
+    margin-bottom: 2vh;
+    text-decoration-line: none;
+    color: #5c3d8c;
+   font-size: 2rem;
+}
+button{
+    color: #5c3d8c;
+    font-size: 1rem;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+}
